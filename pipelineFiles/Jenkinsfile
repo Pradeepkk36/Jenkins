@@ -1,0 +1,25 @@
+## pipeline-style ##
+pipeline {
+    agent = any
+    stages {
+        stage ('Build') {
+            steps {
+                scripts {
+                    sh """
+                        echo "Hello from build"
+                    """
+                }
+            }
+        }
+
+        stage ('Test') {
+            steps {
+                script {
+                    sh """
+                        echo "Hello form test demo"
+                    """
+                }
+            }
+        }
+    }
+}
